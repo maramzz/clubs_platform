@@ -7,7 +7,7 @@ $nbEvents = $cnx->query("SELECT COUNT(*) FROM events")->fetchColumn();
 $nbUsers  = $cnx->query("SELECT COUNT(*) FROM users WHERE role = 'etudiant'")->fetchColumn();
 $basePath = '..';
 ?>
-
+<-- interface/index.php -->
 <!DOCTYPE html>
 <html lang="fr">
 
