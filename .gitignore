@@ -1,0 +1,22 @@
+# PHP
+*.log
+*.cache
+*.env
+!.env.example
+/vendor/
+composer.lock
+
+# Caches
+/.phpunit.result.cache
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# XAMPP
+xamppfiles/
